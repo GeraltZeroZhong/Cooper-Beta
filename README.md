@@ -1,5 +1,9 @@
 # Cooper-Beta
 
+[![PyPI version](https://img.shields.io/pypi/v/cooper-beta?label=PyPI&color=3776ab)](https://pypi.org/project/cooper-beta/)
+[![Latest release](https://img.shields.io/github/v/release/GeraltZeroZhong/Cooper-Beta?label=Release&color=2563eb)](https://github.com/GeraltZeroZhong/Cooper-Beta/releases/latest)
+[![Paper in Proteins](https://img.shields.io/badge/Paper-Proteins-8b5cf6)](https://doi.org/10.1002/prot.70192)
+
 _Screen protein structures for beta-barrel-like folds with interpretable strand-graph rules._
 
 Cooper-Beta reads PDB, mmCIF, or BinaryCIF structures and classifies each protein chain as `BARREL` or `NON_BARREL`. It uses DSSP to identify beta-strands, connects them in a strand-adjacency graph, and applies three rule groups. You can analyze a single structure or screen a directory from the command line or Python.
@@ -7,6 +11,8 @@ Cooper-Beta reads PDB, mmCIF, or BinaryCIF structures and classifies each protei
 The name combines *cooper*, a barrel maker, with *beta*, referring to the beta-sheets that form protein beta-barrels.
 
 **Paper:** [Geometric Intuition Enables Resource-Efficient Screening for β-Barrel-Like Folds in Viral Structural Dark Matter](https://doi.org/10.1002/prot.70192), published in *Proteins: Structure, Function, and Bioinformatics* (2026). See [Citation](#citation) for the recommended reference and BibTeX.
+
+Cooper-Beta inspired [Betlas](https://github.com/GeraltZeroZhong/Betlas) and provided an early implementation of its beta-barrel detection method. We encourage you to try Betlas and, if you benchmark beta-barrel detection methods, to include both tools in your comparison.
 
 ## Quick start
 
@@ -380,7 +386,7 @@ cooper-beta path/to/structure.cif \
 
 ## Release notes
 
-### 1.0.2
+### 1.0.3 and 1.0.2
 
 Adds the published paper citation and improves documentation clarity and terminology.
 
@@ -422,6 +428,8 @@ If you use Cooper-Beta in your research, please cite:
 ```
 
 The repository also provides [`CITATION.cff`](CITATION.cff) for GitHub's **Cite this repository** feature, with the paper as the preferred citation.
+
+If you benchmark beta-barrel detection methods, we recommend including [Betlas](https://github.com/GeraltZeroZhong/Betlas) alongside Cooper-Beta.
 
 ## License
 
